@@ -1,0 +1,38 @@
+Q1. Explain the primary differences between TensorFlow and PyTorch. When would you choose one over the other?
+TensorFlow
+Uses static computation graphs (Graph mode), though TF 2.x supports eager execution.
+Great for production, deployment, and scaling using TensorFlow Serving, TFLite, and TensorFlow.js.
+Backed by Google; excellent for mobile and edge applications.
+PyTorch
+Uses dynamic computation graphs (define-by-run), making it easier to debug and experiment.
+Very popular in research due to flexibility and Pythonic design.
+Backed by Meta (Facebook).
+When to choose which:
+Choose TensorFlow when deploying models at scale, mobile apps, or production pipelines.
+Choose PyTorch for research, fast prototyping, and building experimental neural networks.
+Q2. Describe two use cases for Jupyter Notebooks in AI development.
+Interactive experimentation and prototyping
+Run code cell-by-cell, visualize outputs instantly, tweak parameters quickly.
+Data exploration and visualization
+Ideal for inspecting datasets, plotting graphs with Matplotlib/Seaborn, and performing exploratory data analysis (EDA).
+Q3. How does spaCy enhance NLP tasks compared to basic Python string operations?
+spaCy offers:
+Tokenization that understands grammar, punctuation, and sentence boundaries.
+Named Entity Recognition (NER) to extract people, brands, locations, etc.
+Part-of-speech tagging and dependency parsing.
+Pre-trained NLP pipelines optimized for speed and accuracy.
+Basic Python string operations only handle:
+splitting text by characters or spaces
+basic searching
+no semantic or linguistic understanding
+spaCy transforms raw text into structured linguistic information.
+Comparative Analysis: Scikit-learn vs TensorFlow
+1. Target Applications
+Scikit-learn: classical ML — SVM, KNN, decision trees, clustering, regression.
+TensorFlow: deep learning — CNNs, RNNs, transformers, neural networks.
+2. Ease of Use
+Scikit-learn: easier for beginners; single-line model training (model.fit()).
+TensorFlow: more complex; requires understanding of layers, tensors, training loops.
+3. Community Support
+Scikit-learn: strong academic and classical ML community.
+TensorFlow: massive global community, extensive tutorials, industry adoption.
